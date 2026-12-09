@@ -1,0 +1,20 @@
+name: qca-mlpepper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - jupyter
+  - h5py
+  - qcportal>=0.65
+  - qcfractal>=0.65
+  - qcfractalcompute>=0.65
+  - rdkit>=2025.9
+  - openff-toolkit>=0.18
+  - openff-qcsubmit>=0.57
+  - openbabel
+  - loguru
+  - periodictable
+  - pip
+  - pip:
+    - git+https://github.com/openforcefield/tmos.git@bc14096f47adc47ea7e0de81a1233d947ffb8dbd
