@@ -19,6 +19,8 @@ defaults:
 
 jobs:
   exec-lifecycle:
+    # on pull_request events, only run for the `tracking` label
+    if: ${{ github.event_name != 'pull_request' || github.event.label.name == 'tracking' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
