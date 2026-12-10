@@ -6,9 +6,8 @@ An extension of [MLPepper RECAP Optimized Fragments v1.0](https://github.com/ope
 with the component molecules of the OpenFF Sage physical property (Evaluator) training and validation sets
 (snapshot `targets_4Dec2026`) whose SMILES did not match a molecule in that dataset.
 The molecules were identified and prepared in [chrisiacovella/smiles_optimization](https://github.com/chrisiacovella/smiles_optimization)
-(commit `f5172175c2`): for each SMILES, 5 conformers were generated with the OpenFF toolkit and optimized with the
-AIMNet2 model (wb97m-d3) using the ASE BFGS optimizer (fmax 0.05 eV/Å), and a single optimized conformer was kept per
-molecule. Each entry is labeled by the SMILES stored with its record in
+(commit `f5172175c2`): for each SMILES, a maximum of 5 conformers were generated with the OpenFF toolkit and optimized with the
+AIMNet2 model (wb97m-d3) using the ASE BFGS optimizer (fmax 0.05 eV/Å), and the lowest energy conformer was kept per molecule.. Each entry is labeled by the SMILES stored with its record in
 [optimized_structures.hdf5](https://github.com/chrisiacovella/smiles_optimization/blob/f5172175c2ef51bc9026834ea3d859e6c94da82c/optimization/optimized_structures/optimized_structures.hdf5)
 (sha256 `80b47a53393e513b4a570d9875944f4d64248bd264d1b42e87cca0e8fd47f7fb`).
 Connectivity and bond orders were perceived from each geometry with [tmos](https://github.com/openforcefield/tmos),
@@ -32,13 +31,12 @@ saved, instead we recommend building the ESP from the MBIS atomic multipoles.
 - Number of unique molecules: 173
 - Number of filtered molecules: 0
 - Number of Conformers: 173
-- Number of conformers (min mean max): 1, 1.00, 1
+- Number of conformers (min mean max): 1, 1, 1
 - Molecular Weight (min mean max): 32.04, 132.63, 388.04
 - Multiplicities: 1
 - Set of charges: 0.0
 - Enumerated stereoisomers: False
 - Enumerated tautomers: False
-- Conformers: 5 generated with the OpenFF toolkit and AIMNet2-optimized upstream, 1 kept per molecule
 - Dataset Submitter: Jennifer A. Clark
 - Dataset Curator: Chris Iacovella
 - Dataset Generator: Chris Iacovella
