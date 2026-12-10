@@ -4,6 +4,7 @@ on:
   pull_request:
     branches:
       - master
+    types: [opened, synchronize, reopened, labeled, unlabeled]
     paths:
       - 'submissions/**/dataset*.json*'
       - 'submissions/**/compute*.json*'
@@ -15,7 +16,7 @@ defaults:
 
 jobs:
   dataset_validation:
-    if: ${{ ! contains(github.event.issue.labels.*.name, 'validation-off') }}
+    if: ${{ ! contains(github.event.pull_request.labels.*.name, 'validation-off') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
