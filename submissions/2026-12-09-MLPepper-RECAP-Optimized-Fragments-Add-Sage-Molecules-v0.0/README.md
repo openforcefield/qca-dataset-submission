@@ -21,6 +21,10 @@ and with the ddX water implicit solvent model. The aim of the dataset is to prov
 electrostatic properties which can be used to generate ML models for partial charge prediction; the wavefunction is not
 saved, instead we recommend building the ESP from the MBIS atomic multipoles.
 
+### Changelog
+
+- 2026-12-10: Added `2_generate_dataset_add_spec.ipynb` to add cuEST-enabled copies of existing specifications.
+
 ### General Information
 
 - Date: 2026-12-09
@@ -44,10 +48,12 @@ saved, instead we recommend building the ESP from the MBIS atomic multipoles.
 ### QCSubmit generation pipeline
 
 - `generate_dataset.ipynb`: A python notebook which shows how the dataset was prepared from the input HDF5 file.
+- `2_generate_dataset_add_spec.ipynb`: A python notebook which adds cuEST-enabled copies of all existing specifications.
 
 ### QCSubmit Manifest
 
 - `generate_dataset.ipynb`
+- `2_generate_dataset_add_spec.ipynb`
 - `environment.yml`: Conda environment file to perform this workflow
 - `environment_full.yaml`: All installed packages with versions for successful completion of this workflow
 - `scaffold.json.bz2`: A compressed json file of the original target dataset
