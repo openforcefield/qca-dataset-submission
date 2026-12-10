@@ -31,7 +31,7 @@ jobs:
           ulimit -a
 
       - name: Install environment
-        uses: mamba-org/setup-micromamba@v1
+        uses: mamba-org/setup-micromamba@v3
         with:
           environment-file: devtools/conda-envs/error-cycle.yaml
           create-args: >-
@@ -40,8 +40,8 @@ jobs:
 
       - name: Environment Information
         run: |
-          conda info
-          conda list
+          micromamba info
+          micromamba list
 
       - name: Run lifecycle processing script
         env:
