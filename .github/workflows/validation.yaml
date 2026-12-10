@@ -28,7 +28,7 @@ jobs:
           ulimit -a
 
       - name: Install environment
-        uses: mamba-org/setup-micromamba@v1
+        uses: mamba-org/setup-micromamba@v2
         with:
           environment-file: devtools/conda-envs/validation.yaml
           create-args: >-
@@ -37,8 +37,8 @@ jobs:
 
       - name: Environment Information
         run: |
-          conda info
-          conda list
+          micromamba info
+          micromamba list
 
       - id: file_changes
         uses: trilom/file-changes-action@v1.2.4
